@@ -1,0 +1,13 @@
+torch>=2.1
+transformers>=4.56
+huggingface_hub
+numpy
+pandas
+scipy
+scikit-learn
+opencv-python-headless
+imageio
+imageio-ffmpeg
+Pillow
+matplotlib
+tqdm
